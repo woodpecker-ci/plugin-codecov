@@ -1,6 +1,14 @@
 # Changelog
 
-## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-11-22
+## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-11-29
+
+### ❤️ Thanks to all contributors! ❤️
+
+@kayaal34
+
+### 📚 Documentation
+
+- docs: add settings table [[#259](https://github.com/woodpecker-ci/plugin-codecov/pull/259)]
 
 ### 📦️ Dependency
 
