@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#260](https://github.com/woodpecker-ci/plugin-codecov/pull/260)]
 - chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#261](https://github.com/woodpecker-ci/plugin-codecov/pull/261)]
 - chore(deps): update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#258](https://github.com/woodpecker-ci/plugin-codecov/pull/258)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.4 [[#257](https://github.com/woodpecker-ci/plugin-codecov/pull/257)]
