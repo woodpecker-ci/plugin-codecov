@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-05
+## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-10
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- chore(deps): update go toolchain directive to v1.27.5 [[#262](https://github.com/woodpecker-ci/plugin-codecov/pull/262)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#260](https://github.com/woodpecker-ci/plugin-codecov/pull/260)]
 - chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#261](https://github.com/woodpecker-ci/plugin-codecov/pull/261)]
 - chore(deps): update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#258](https://github.com/woodpecker-ci/plugin-codecov/pull/258)]
