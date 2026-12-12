@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- chore(deps): update golangci/golangci-lint docker tag to v2.16.0 [[#264](https://github.com/woodpecker-ci/plugin-codecov/pull/264)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.2.0 [[#263](https://github.com/woodpecker-ci/plugin-codecov/pull/263)]
 - chore(deps): update go toolchain directive to v1.27.5 [[#262](https://github.com/woodpecker-ci/plugin-codecov/pull/262)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#260](https://github.com/woodpecker-ci/plugin-codecov/pull/260)]
