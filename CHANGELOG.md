@@ -1,5 +1,36 @@
 # Changelog
 
+## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-12
+
+### ❤️ Thanks to all contributors! ❤️
+
+@kayaal34
+
+### 📚 Documentation
+
+- docs: add settings table [[#259](https://github.com/woodpecker-ci/plugin-codecov/pull/259)]
+
+### 📦️ Dependency
+
+- chore(deps): update pre-commit non-major [[#265](https://github.com/woodpecker-ci/plugin-codecov/pull/265)]
+- chore(deps): update golangci/golangci-lint docker tag to v2.16.0 [[#264](https://github.com/woodpecker-ci/plugin-codecov/pull/264)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.2.0 [[#263](https://github.com/woodpecker-ci/plugin-codecov/pull/263)]
+- chore(deps): update go toolchain directive to v1.27.5 [[#262](https://github.com/woodpecker-ci/plugin-codecov/pull/262)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#260](https://github.com/woodpecker-ci/plugin-codecov/pull/260)]
+- chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#261](https://github.com/woodpecker-ci/plugin-codecov/pull/261)]
+- chore(deps): update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#258](https://github.com/woodpecker-ci/plugin-codecov/pull/258)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.4 [[#257](https://github.com/woodpecker-ci/plugin-codecov/pull/257)]
+- chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.1 [[#256](https://github.com/woodpecker-ci/plugin-codecov/pull/256)]
+- chore(deps): update go toolchain directive to v1.27.4 [[#255](https://github.com/woodpecker-ci/plugin-codecov/pull/255)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.3 [[#254](https://github.com/woodpecker-ci/plugin-codecov/pull/254)]
+- chore(deps): update pre-commit hook igorshubovych/markdownlint-cli to v0.50.0 [[#253](https://github.com/woodpecker-ci/plugin-codecov/pull/253)]
+- chore(deps): update go toolchain directive to v1.27.3 [[#252](https://github.com/woodpecker-ci/plugin-codecov/pull/252)]
+- chore(deps): update golangci/golangci-lint docker tag to v2.15.0 [[#250](https://github.com/woodpecker-ci/plugin-codecov/pull/250)]
+- chore(deps): update pre-commit hook golangci/golangci-lint to v2.15.0 [[#251](https://github.com/woodpecker-ci/plugin-codecov/pull/251)]
+- chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.9.10 [[#249](https://github.com/woodpecker-ci/plugin-codecov/pull/249)]
+- chore(deps): update go toolchain directive to v1.27.2 [[#248](https://github.com/woodpecker-ci/plugin-codecov/pull/248)]
+- fix(deps): update module github.com/urfave/cli/v3 to v3.14.0 [[#245](https://github.com/woodpecker-ci/plugin-codecov/pull/245)]
+
 ## [2.3.3](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.3) - 2026-09-26
 
 ### 📦️ Dependency
