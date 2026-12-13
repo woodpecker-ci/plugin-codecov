@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-12
+## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-13
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- fix(deps): update module github.com/urfave/cli/v3 to v3.15.0 [[#266](https://github.com/woodpecker-ci/plugin-codecov/pull/266)]
 - chore(deps): update pre-commit non-major [[#265](https://github.com/woodpecker-ci/plugin-codecov/pull/265)]
 - chore(deps): update golangci/golangci-lint docker tag to v2.16.0 [[#264](https://github.com/woodpecker-ci/plugin-codecov/pull/264)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.2.0 [[#263](https://github.com/woodpecker-ci/plugin-codecov/pull/263)]
