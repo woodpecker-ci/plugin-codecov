@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- fix(deps): update module github.com/urfave/cli/v3 to v3.16.0 [[#269](https://github.com/woodpecker-ci/plugin-codecov/pull/269)]
 - chore(deps): update pre-commit non-major [[#268](https://github.com/woodpecker-ci/plugin-codecov/pull/268)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.15.2 [[#267](https://github.com/woodpecker-ci/plugin-codecov/pull/267)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.15.0 [[#266](https://github.com/woodpecker-ci/plugin-codecov/pull/266)]
