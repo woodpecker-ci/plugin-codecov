@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-22
+## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-23
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- fix(deps): update module github.com/urfave/cli/v3 to v3.16.2 [[#271](https://github.com/woodpecker-ci/plugin-codecov/pull/271)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.16.1 [[#270](https://github.com/woodpecker-ci/plugin-codecov/pull/270)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.16.0 [[#269](https://github.com/woodpecker-ci/plugin-codecov/pull/269)]
 - chore(deps): update pre-commit non-major [[#268](https://github.com/woodpecker-ci/plugin-codecov/pull/268)]
