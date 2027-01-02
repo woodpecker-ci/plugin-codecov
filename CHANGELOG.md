@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2026-12-29
+## [2.3.4](https://github.com/woodpecker-ci/plugin-codecov/releases/tag/v2.3.4) - 2027-01-02
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- chore(deps): update pre-commit hook hadolint/hadolint to v2.20.0 [[#274](https://github.com/woodpecker-ci/plugin-codecov/pull/274)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.17.1 [[#273](https://github.com/woodpecker-ci/plugin-codecov/pull/273)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.16.3 [[#272](https://github.com/woodpecker-ci/plugin-codecov/pull/272)]
 - fix(deps): update module github.com/urfave/cli/v3 to v3.16.2 [[#271](https://github.com/woodpecker-ci/plugin-codecov/pull/271)]
